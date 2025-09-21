@@ -1,0 +1,19 @@
+{
+  "name": "Lương Thị AAAA",
+  "description": "Nhân viên Sản xuất - Cố vấn (ID: 78)",
+  "email": "lương.thị.aaaa@fake.com",
+  "phone": "0900000078",
+  "department": "Sản xuất",
+  "position": "Cố vấn",
+  "upload_time": 1758477839.468386,
+  "file_path": "uploads/466246d8-7d50-476f-8d90-dfac16309d11_person_78.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Võ Minh MMMMMMM",
+  "description": "Nhân viên Kinh doanh - Chuyên gia (ID: 168)",
+  "email": "võ.minh.mmmmmmm@yahoo.com",
+  "phone": "0900000168",
+  "department": "Kinh doanh",
+  "position": "Chuyên gia",
+  "upload_time": 1758478041.0164611,
+  "file_path": "uploads/e252bad8-fbad-4eeb-984d-6a0f77a481c2_person_168.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Tôn Văn W",
+      "confidence": 0.7271514534950256
+    }
+  ]
+}

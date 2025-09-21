@@ -1,0 +1,19 @@
+{
+  "name": "Bùi Minh PPPPPPP",
+  "description": "Nhân viên Đào tạo - Thực tập sinh (ID: 171)",
+  "email": "bùi.minh.ppppppp@demo.com",
+  "phone": "0900000171",
+  "department": "Đào tạo",
+  "position": "Thực tập sinh",
+  "upload_time": 1758478047.522628,
+  "file_path": "uploads/c901e792-abe7-43a6-9a2e-203d8b0f9f18_person_171.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Trần Văn B",
+      "confidence": 0.7448163032531738
+    }
+  ]
+}

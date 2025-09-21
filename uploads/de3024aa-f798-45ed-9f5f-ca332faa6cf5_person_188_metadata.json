@@ -1,0 +1,19 @@
+{
+  "name": "Đặng Hồng G",
+  "description": "Nhân viên Công nghệ thông tin - Trưởng phòng (ID: 188)",
+  "email": "đặng.hồng.g@example.com",
+  "phone": "0900000188",
+  "department": "Công nghệ thông tin",
+  "position": "Trưởng phòng",
+  "upload_time": 1758478086.912239,
+  "file_path": "uploads/de3024aa-f798-45ed-9f5f-ca332faa6cf5_person_188.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

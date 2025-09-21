@@ -1,0 +1,19 @@
+{
+  "name": "Quách Văn DD",
+  "description": "Nhân viên Logistics - Trưởng nhóm (ID: 29)",
+  "email": "quách.văn.dd@example.com",
+  "phone": "0900000029",
+  "department": "Logistics",
+  "position": "Trưởng nhóm",
+  "upload_time": 1758477734.266885,
+  "file_path": "uploads/2ddc54e6-2b09-4a0a-8936-fd0f856a7bc3_person_29.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

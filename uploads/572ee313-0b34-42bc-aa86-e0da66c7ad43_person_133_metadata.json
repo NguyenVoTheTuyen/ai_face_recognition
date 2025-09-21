@@ -1,0 +1,19 @@
+{
+  "name": "Dương Minh DDDDDD",
+  "description": "Nhân viên Nghiên cứu phát triển - Trưởng nhóm (ID: 133)",
+  "email": "dương.minh.dddddd@sample.com",
+  "phone": "0900000133",
+  "department": "Nghiên cứu phát triển",
+  "position": "Trưởng nhóm",
+  "upload_time": 1758477958.6726599,
+  "file_path": "uploads/572ee313-0b34-42bc-aa86-e0da66c7ad43_person_133.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

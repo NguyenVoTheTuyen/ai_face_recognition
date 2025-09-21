@@ -1,0 +1,19 @@
+{
+  "name": "Dương Văn N",
+  "description": "Nhân viên Đào tạo - Tư vấn (ID: 13)",
+  "email": "dương.văn.n@test.com",
+  "phone": "0900000013",
+  "department": "Đào tạo",
+  "position": "Tư vấn",
+  "upload_time": 1758477701.755581,
+  "file_path": "uploads/1ccda54f-3e8e-42a0-b737-49d08d851fc7_person_13.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

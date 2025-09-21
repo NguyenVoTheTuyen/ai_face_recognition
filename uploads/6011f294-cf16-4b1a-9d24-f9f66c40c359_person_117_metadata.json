@@ -1,0 +1,19 @@
+{
+  "name": "Thái Thị NNNNN",
+  "description": "Nhân viên Đào tạo - Giám đốc (ID: 117)",
+  "email": "thái.thị.nnnnn@demo.com",
+  "phone": "0900000117",
+  "department": "Đào tạo",
+  "position": "Giám đốc",
+  "upload_time": 1758477924.647769,
+  "file_path": "uploads/6011f294-cf16-4b1a-9d24-f9f66c40c359_person_117.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

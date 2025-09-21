@@ -1,0 +1,19 @@
+{
+  "name": "Trần Minh LLLLLLL",
+  "description": "Nhân viên Logistics - Trưởng phòng (ID: 167)",
+  "email": "trần.minh.lllllll@fake.com",
+  "phone": "0900000167",
+  "department": "Logistics",
+  "position": "Trưởng phòng",
+  "upload_time": 1758478038.345063,
+  "file_path": "uploads/9380c0bb-b9b5-4a96-a078-82fef19e2f7c_person_167.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

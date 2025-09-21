@@ -1,0 +1,19 @@
+{
+  "name": "Lê Hồng A",
+  "description": "Nhân viên Pháp chế - Kỹ sư (ID: 182)",
+  "email": "lê.hồng.a@company.com",
+  "phone": "0900000182",
+  "department": "Pháp chế",
+  "position": "Kỹ sư",
+  "upload_time": 1758478074.843338,
+  "file_path": "uploads/646e46c6-12b3-431b-b304-e0a0fedbd9fd_person_182.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Bùi Văn ZZ",
+      "confidence": 0.7238629758358002
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Tôn Văn W",
+  "description": "Nhân viên Pháp chế - Quản lý dự án (ID: 22)",
+  "email": "tôn.văn.w@demo.com",
+  "phone": "0900000022",
+  "department": "Pháp chế",
+  "position": "Quản lý dự án",
+  "upload_time": 1758477718.428297,
+  "file_path": "uploads/4b9bc9b4-c3e7-4504-88b3-5fc760d95562_person_22.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Tăng Thị KKKK",
+  "description": "Nhân viên Bảo trì - Giám đốc (ID: 88)",
+  "email": "tăng.thị.kkkk@yahoo.com",
+  "phone": "0900000088",
+  "department": "Bảo trì",
+  "position": "Giám đốc",
+  "upload_time": 1758477861.455806,
+  "file_path": "uploads/d9a23c87-410c-4fef-8d22-9d931802341a_person_88.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

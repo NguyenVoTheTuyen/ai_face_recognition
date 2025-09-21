@@ -1,0 +1,19 @@
+{
+  "name": "Vũ Thị FFFFF",
+  "description": "Nhân viên Sản xuất - Quản lý dự án (ID: 109)",
+  "email": "vũ.thị.fffff@gmail.com",
+  "phone": "0900000109",
+  "department": "Sản xuất",
+  "position": "Quản lý dự án",
+  "upload_time": 1758477909.721279,
+  "file_path": "uploads/4bf547e8-6e57-4f44-b2c0-52948960e67a_person_109.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

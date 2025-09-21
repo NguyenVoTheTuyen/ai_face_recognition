@@ -1,0 +1,19 @@
+{
+  "name": "Đinh Hồng N",
+  "description": "Nhân viên Kế toán - Giám đốc (ID: 195)",
+  "email": "đinh.hồng.n@gmail.com",
+  "phone": "0900000195",
+  "department": "Kế toán",
+  "position": "Giám đốc",
+  "upload_time": 1758478101.721109,
+  "file_path": "uploads/946dbea9-4779-425f-b851-1aaa1a2f9736_person_195.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

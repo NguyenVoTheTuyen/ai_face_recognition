@@ -1,0 +1,19 @@
+{
+  "name": "Phạm Minh TTTTT",
+  "description": "Nhân viên Logistics - Kỹ sư (ID: 123)",
+  "email": "phạm.minh.ttttt@demo.com",
+  "phone": "0900000123",
+  "department": "Logistics",
+  "position": "Kỹ sư",
+  "upload_time": 1758477937.364726,
+  "file_path": "uploads/1f5cf4fb-5c80-458e-be7b-c970ef0ade2b_person_123.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

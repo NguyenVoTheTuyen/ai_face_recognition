@@ -1,0 +1,19 @@
+{
+  "name": "Hà Minh AAAAAAA",
+  "description": "Nhân viên Pháp chế - Cố vấn (ID: 156)",
+  "email": "hà.minh.aaaaaaa@demo.com",
+  "phone": "0900000156",
+  "department": "Pháp chế",
+  "position": "Cố vấn",
+  "upload_time": 1758478013.4603038,
+  "file_path": "uploads/5ce8e8dc-3a6d-4bab-9904-0ff4bac2a76c_person_156.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Vũ Minh WWWWW",
+      "confidence": 0.7200998067855835
+    }
+  ]
+}

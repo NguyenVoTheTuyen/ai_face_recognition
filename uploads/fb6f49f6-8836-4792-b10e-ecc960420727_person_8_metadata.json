@@ -1,0 +1,19 @@
+{
+  "name": "Đặng Văn I",
+  "description": "Nhân viên Logistics - Chuyên viên (ID: 8)",
+  "email": "đặng.văn.i@sample.com",
+  "phone": "0900000008",
+  "department": "Logistics",
+  "position": "Chuyên viên",
+  "upload_time": 1758477692.055798,
+  "file_path": "uploads/fb6f49f6-8836-4792-b10e-ecc960420727_person_8.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

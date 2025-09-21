@@ -1,0 +1,19 @@
+{
+  "name": "Võ Văn WW",
+  "description": "Nhân viên Logistics - Tư vấn (ID: 48)",
+  "email": "võ.văn.ww@gmail.com",
+  "phone": "0900000048",
+  "department": "Logistics",
+  "position": "Tư vấn",
+  "upload_time": 1758477772.8653069,
+  "file_path": "uploads/cef5eabc-c413-4f8e-81ed-d66e115e56f6_person_48.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

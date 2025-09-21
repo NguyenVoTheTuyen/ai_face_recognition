@@ -1,0 +1,19 @@
+{
+  "name": "Trần Thị DDDDD",
+  "description": "Nhân viên An toàn lao động - Kỹ sư (ID: 107)",
+  "email": "trần.thị.ddddd@yahoo.com",
+  "phone": "0900000107",
+  "department": "An toàn lao động",
+  "position": "Kỹ sư",
+  "upload_time": 1758477905.433703,
+  "file_path": "uploads/a9a02baa-be58-4753-81ef-26d9fb33dee9_person_107.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

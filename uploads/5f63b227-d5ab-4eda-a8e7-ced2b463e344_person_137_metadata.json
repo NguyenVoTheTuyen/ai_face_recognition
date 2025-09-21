@@ -1,0 +1,19 @@
+{
+  "name": "Tô Minh HHHHHH",
+  "description": "Nhân viên Sản xuất - Nhân viên (ID: 137)",
+  "email": "tô.minh.hhhhhh@fake.com",
+  "phone": "0900000137",
+  "department": "Sản xuất",
+  "position": "Nhân viên",
+  "upload_time": 1758477966.794125,
+  "file_path": "uploads/5f63b227-d5ab-4eda-a8e7-ced2b463e344_person_137.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Ngô Minh CCCCCC",
+      "confidence": 0.7262994199991226
+    }
+  ]
+}

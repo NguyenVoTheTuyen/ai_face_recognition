@@ -1,0 +1,19 @@
+{
+  "name": "Thái Minh NNNNNN",
+  "description": "Nhân viên Công nghệ thông tin - Cố vấn (ID: 143)",
+  "email": "thái.minh.nnnnnn@gmail.com",
+  "phone": "0900000143",
+  "department": "Công nghệ thông tin",
+  "position": "Cố vấn",
+  "upload_time": 1758477981.750031,
+  "file_path": "uploads/f8c8bb2a-429b-4128-bc7f-b078cb94a31b_person_143.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

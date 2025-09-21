@@ -1,0 +1,19 @@
+{
+  "name": "Lâm Thị LLLLL",
+  "description": "Nhân viên Sản xuất - Nhân viên (ID: 115)",
+  "email": "lâm.thị.lllll@gmail.com",
+  "phone": "0900000115",
+  "department": "Sản xuất",
+  "position": "Nhân viên",
+  "upload_time": 1758477920.878314,
+  "file_path": "uploads/42b7120b-4863-48be-ba4a-3cf2cb15a7c5_person_115.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

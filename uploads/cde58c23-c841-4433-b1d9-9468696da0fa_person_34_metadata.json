@@ -1,0 +1,19 @@
+{
+  "name": "Đỗ Văn II",
+  "description": "Nhân viên Đào tạo - Nhân viên (ID: 34)",
+  "email": "đỗ.văn.ii@yahoo.com",
+  "phone": "0900000034",
+  "department": "Đào tạo",
+  "position": "Nhân viên",
+  "upload_time": 1758477744.4909272,
+  "file_path": "uploads/cde58c23-c841-4433-b1d9-9468696da0fa_person_34.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Mai Minh KKKKKK",
+  "description": "Nhân viên Nhân sự - Cố vấn (ID: 140)",
+  "email": "mai.minh.kkkkkk@demo.com",
+  "phone": "0900000140",
+  "department": "Nhân sự",
+  "position": "Cố vấn",
+  "upload_time": 1758477973.669236,
+  "file_path": "uploads/700f1a0c-1330-47bb-a085-f695c7c22686_person_140.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

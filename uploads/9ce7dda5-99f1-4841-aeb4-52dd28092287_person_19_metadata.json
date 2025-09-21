@@ -1,0 +1,19 @@
+{
+  "name": "Cao Văn T",
+  "description": "Nhân viên An toàn lao động - Cố vấn (ID: 19)",
+  "email": "cao.văn.t@gmail.com",
+  "phone": "0900000019",
+  "department": "An toàn lao động",
+  "position": "Cố vấn",
+  "upload_time": 1758477713.658876,
+  "file_path": "uploads/9ce7dda5-99f1-4841-aeb4-52dd28092287_person_19.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Võ Văn H",
+      "confidence": 0.7055539488792419
+    }
+  ]
+}

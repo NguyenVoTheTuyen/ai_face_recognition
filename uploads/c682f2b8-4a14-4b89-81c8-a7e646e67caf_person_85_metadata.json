@@ -1,0 +1,19 @@
+{
+  "name": "Hà Thị HHHH",
+  "description": "Nhân viên Kinh doanh - Chuyên viên (ID: 85)",
+  "email": "hà.thị.hhhh@demo.com",
+  "phone": "0900000085",
+  "department": "Kinh doanh",
+  "position": "Chuyên viên",
+  "upload_time": 1758477855.739595,
+  "file_path": "uploads/c682f2b8-4a14-4b89-81c8-a7e646e67caf_person_85.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

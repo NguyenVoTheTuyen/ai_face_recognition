@@ -1,0 +1,19 @@
+{
+  "name": "Đào Thị YYY",
+  "description": "Nhân viên Kinh doanh - Nhân viên (ID: 76)",
+  "email": "đào.thị.yyy@test.com",
+  "phone": "0900000076",
+  "department": "Kinh doanh",
+  "position": "Nhân viên",
+  "upload_time": 1758477834.4895449,
+  "file_path": "uploads/5bb289b6-cab9-49dd-bc8a-9f9c1f48c7ab_person_76.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

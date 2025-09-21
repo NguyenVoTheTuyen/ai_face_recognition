@@ -1,0 +1,19 @@
+{
+  "name": "Bạch Văn HHH",
+  "description": "Nhân viên Bảo trì - Kỹ sư (ID: 59)",
+  "email": "bạch.văn.hhh@gmail.com",
+  "phone": "0900000059",
+  "department": "Bảo trì",
+  "position": "Kỹ sư",
+  "upload_time": 1758477798.775073,
+  "file_path": "uploads/73c51f97-776d-4b17-a456-4ee3c0f59154_person_59.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

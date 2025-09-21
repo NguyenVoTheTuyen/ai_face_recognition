@@ -1,0 +1,19 @@
+{
+  "name": "Võ Hồng F",
+  "description": "Nhân viên Đào tạo - Phân tích viên (ID: 187)",
+  "email": "võ.hồng.f@hotmail.com",
+  "phone": "0900000187",
+  "department": "Đào tạo",
+  "position": "Phân tích viên",
+  "upload_time": 1758478084.679025,
+  "file_path": "uploads/daca39be-84fe-4c66-adaa-cc856ec367a8_person_187.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Trần Minh LLLLLLL",
+      "confidence": 0.7103893458843231
+    }
+  ]
+}

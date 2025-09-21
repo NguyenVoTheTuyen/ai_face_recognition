@@ -1,0 +1,19 @@
+{
+  "name": "Lê Văn MM",
+  "description": "Nhân viên Tài chính - Tư vấn (ID: 38)",
+  "email": "lê.văn.mm@gmail.com",
+  "phone": "0900000038",
+  "department": "Tài chính",
+  "position": "Tư vấn",
+  "upload_time": 1758477752.6183438,
+  "file_path": "uploads/bc8c08c8-603f-410e-9849-46dcd4c1e143_person_38.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

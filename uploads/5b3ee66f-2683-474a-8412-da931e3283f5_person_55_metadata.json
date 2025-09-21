@@ -1,0 +1,19 @@
+{
+  "name": "Lâm Văn DDD",
+  "description": "Nhân viên Chất lượng - Thực tập sinh (ID: 55)",
+  "email": "lâm.văn.ddd@hotmail.com",
+  "phone": "0900000055",
+  "department": "Chất lượng",
+  "position": "Thực tập sinh",
+  "upload_time": 1758477789.53901,
+  "file_path": "uploads/5b3ee66f-2683-474a-8412-da931e3283f5_person_55.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

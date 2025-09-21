@@ -1,0 +1,19 @@
+{
+  "name": "Lâm Văn V",
+  "description": "Nhân viên Công nghệ thông tin - Chuyên gia (ID: 21)",
+  "email": "lâm.văn.v@test.com",
+  "phone": "0900000021",
+  "department": "Công nghệ thông tin",
+  "position": "Chuyên gia",
+  "upload_time": 1758477716.768975,
+  "file_path": "uploads/3ab2a3e0-5ab3-4f4f-9167-349d6cedb562_person_21.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

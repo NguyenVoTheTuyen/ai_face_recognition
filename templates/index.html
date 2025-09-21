@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RTSP Camera Stream</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            z-index: 1000;
+        }
+        .video-container {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #000;
+        }
+        .video-stream {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+        .controls {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            z-index: 1001;
+        }
+        .btn {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border: 1px solid #fff;
+            padding: 8px 12px;
+            margin: 2px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        .status {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            z-index: 1001;
+        }
+        .upload-section {
+            position: absolute;
+            top: 50px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            width: 300px;
+            z-index: 1001;
+            display: none;
+        }
+        .upload-section.show {
+            display: block;
+        }
+        .form-group {
+            margin-bottom: 10px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 12px;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 6px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        .form-group input[type="file"] {
+            background: white;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>📹 RTSP Camera Stream</h2>
+            <p>Face Recognition System - Chào hỏi tự động qua Console</p>
+        </div>
+        
+        <div class="video-container">
+            <img src="{{ url_for('video_feed') }}" class="video-stream" alt="RTSP Stream">
+        </div>
+        
+        <div class="controls">
+            <button class="btn" onclick="startCamera()">▶️ Start</button>
+            <button class="btn" onclick="stopCamera()">⏹️ Stop</button>
+            <button class="btn" onclick="toggleUpload()">📤 Upload</button>
+            <button class="btn" onclick="checkStatus()">ℹ️ Status</button>
+            <button class="btn" onclick="window.open('/swagger/', '_blank')">📚 API</button>
+        </div>
+        
+        <div class="status" id="status" style="display: none;"></div>
+        
+        <!-- Upload Form (ẩn mặc định) -->
+        <div class="upload-section" id="uploadSection">
+            <h3 style="margin-top: 0;">📤 Upload Face</h3>
+            <form id="uploadForm" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="name">Tên người *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Số điện thoại</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="department">Phòng ban</label>
+                    <input type="text" id="department" name="department">
+                </div>
+                <div class="form-group">
+                    <label for="image">Chọn ảnh *</label>
+                    <input type="file" id="image" name="image" accept="image/*" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%; margin-top: 10px;">Upload</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Toggle upload form
+        function toggleUpload() {
+            const uploadSection = document.getElementById('uploadSection');
+            uploadSection.classList.toggle('show');
+        }
+
+        // Camera controls
+        async function startCamera() {
+            try {
+                const response = await fetch('/start_camera');
+                const data = await response.json();
+                showStatus(data.message, 3000);
+            } catch (error) {
+                showStatus('Lỗi: ' + error.message, 3000);
+            }
+        }
+
+        async function stopCamera() {
+            try {
+                const response = await fetch('/stop_camera');
+                const data = await response.json();
+                showStatus(data.message, 3000);
+            } catch (error) {
+                showStatus('Lỗi: ' + error.message, 3000);
+            }
+        }
+
+        async function checkStatus() {
+            try {
+                const response = await fetch('/status');
+                const data = await response.json();
+                
+                let statusText = `Camera: ${data.status === 'running' ? 'Running' : 'Stopped'}`;
+                statusText += ` | Faces: ${data.face_count}`;
+                statusText += ` | Detection: ${data.face_detection_enabled ? 'ON' : 'OFF'}`;
+                
+                showStatus(statusText, 5000);
+            } catch (error) {
+                showStatus('Lỗi: ' + error.message, 3000);
+            }
+        }
+
+        function showStatus(message, duration = 3000) {
+            const statusDiv = document.getElementById('status');
+            statusDiv.textContent = message;
+            statusDiv.style.display = 'block';
+            
+            setTimeout(() => {
+                statusDiv.style.display = 'none';
+            }, duration);
+        }
+
+        // Upload form
+        document.getElementById('uploadForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData();
+            formData.append('name', document.getElementById('name').value);
+            formData.append('email', document.getElementById('email').value);
+            formData.append('phone', document.getElementById('phone').value);
+            formData.append('department', document.getElementById('department').value);
+            formData.append('image', document.getElementById('image').files[0]);
+            
+            try {
+                const response = await fetch('/upload_face', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const data = await response.json();
+                showStatus(data.message, 5000);
+                
+                if (data.status === 'success') {
+                    document.getElementById('uploadForm').reset();
+                    document.getElementById('uploadSection').classList.remove('show');
+                }
+            } catch (error) {
+                showStatus('Upload error: ' + error.message, 3000);
+            }
+        });
+
+        // Auto check status on load
+        window.addEventListener('load', () => {
+            setTimeout(checkStatus, 1000);
+        });
+    </script>
+</body>
+</html>

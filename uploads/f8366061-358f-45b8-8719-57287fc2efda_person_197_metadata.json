@@ -1,0 +1,19 @@
+{
+  "name": "Tô Hồng P",
+  "description": "Nhân viên Kế toán - Trưởng phòng (ID: 197)",
+  "email": "tô.hồng.p@yahoo.com",
+  "phone": "0900000197",
+  "department": "Kế toán",
+  "position": "Trưởng phòng",
+  "upload_time": 1758478105.892558,
+  "file_path": "uploads/f8366061-358f-45b8-8719-57287fc2efda_person_197.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

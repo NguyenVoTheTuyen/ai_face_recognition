@@ -1,0 +1,19 @@
+{
+  "name": "Nam ngu",
+  "description": "",
+  "email": "thetuyen16@gmail.com",
+  "phone": "0332431251",
+  "department": "AI",
+  "position": "",
+  "upload_time": 1758477815.092785,
+  "file_path": "uploads/2f17ee6a-944a-416d-885d-0699d185673e_namngu.jpeg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

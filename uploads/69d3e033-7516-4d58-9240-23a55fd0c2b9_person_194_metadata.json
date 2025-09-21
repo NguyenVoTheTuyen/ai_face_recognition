@@ -1,0 +1,19 @@
+{
+  "name": "Lý Hồng M",
+  "description": "Nhân viên An toàn lao động - Kỹ thuật viên (ID: 194)",
+  "email": "lý.hồng.m@example.com",
+  "phone": "0900000194",
+  "department": "An toàn lao động",
+  "position": "Kỹ thuật viên",
+  "upload_time": 1758478099.597256,
+  "file_path": "uploads/69d3e033-7516-4d58-9240-23a55fd0c2b9_person_194.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Tăng Thị BBBBB",
+  "description": "Nhân viên Marketing - Trưởng phòng (ID: 105)",
+  "email": "tăng.thị.bbbbb@demo.com",
+  "phone": "0900000105",
+  "department": "Marketing",
+  "position": "Trưởng phòng",
+  "upload_time": 1758477901.2523258,
+  "file_path": "uploads/cd0047dc-1090-4ff8-b290-a4979a2933da_person_105.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

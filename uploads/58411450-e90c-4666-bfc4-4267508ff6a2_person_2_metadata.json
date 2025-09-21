@@ -1,0 +1,19 @@
+{
+  "name": "Lê Văn C",
+  "description": "Nhân viên Vận hành - Trưởng nhóm (ID: 2)",
+  "email": "lê.văn.c@company.com",
+  "phone": "0900000002",
+  "department": "Vận hành",
+  "position": "Trưởng nhóm",
+  "upload_time": 1758477676.84047,
+  "file_path": "uploads/58411450-e90c-4666-bfc4-4267508ff6a2_person_2.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Ngô Minh CCCCCC",
+  "description": "Nhân viên Vận hành - Quản lý dự án (ID: 132)",
+  "email": "ngô.minh.cccccc@company.com",
+  "phone": "0900000132",
+  "department": "Vận hành",
+  "position": "Quản lý dự án",
+  "upload_time": 1758477956.506322,
+  "file_path": "uploads/56621018-b93c-4dc3-a234-4a81ac8b2fd2_person_132.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

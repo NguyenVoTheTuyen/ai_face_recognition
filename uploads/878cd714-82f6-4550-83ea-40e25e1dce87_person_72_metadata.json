@@ -1,0 +1,19 @@
+{
+  "name": "Ngô Thị UUU",
+  "description": "Nhân viên Công nghệ thông tin - Chuyên gia (ID: 72)",
+  "email": "ngô.thị.uuu@example.com",
+  "phone": "0900000072",
+  "department": "Công nghệ thông tin",
+  "position": "Chuyên gia",
+  "upload_time": 1758477825.363009,
+  "file_path": "uploads/878cd714-82f6-4550-83ea-40e25e1dce87_person_72.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

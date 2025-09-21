@@ -1,0 +1,6 @@
+*__pycache__
+venv/
+.env
+volumes/
+.DS_Store
+app/audio

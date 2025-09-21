@@ -1,0 +1,19 @@
+{
+  "name": "Hồ Hồng J",
+  "description": "Nhân viên Kế toán - Phân tích viên (ID: 191)",
+  "email": "hồ.hồng.j@example.com",
+  "phone": "0900000191",
+  "department": "Kế toán",
+  "position": "Phân tích viên",
+  "upload_time": 1758478093.2620108,
+  "file_path": "uploads/8075ac33-dbbd-450b-9421-5ad5d9c32d00_person_191.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Đinh Thị OOOO",
+      "confidence": 0.7191244214773178
+    }
+  ]
+}

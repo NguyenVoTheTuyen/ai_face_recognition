@@ -1,0 +1,19 @@
+{
+  "name": "Mai Văn OO",
+  "description": "Nhân viên Đào tạo - Phó giám đốc (ID: 40)",
+  "email": "mai.văn.oo@example.com",
+  "phone": "0900000040",
+  "department": "Đào tạo",
+  "position": "Phó giám đốc",
+  "upload_time": 1758477757.252148,
+  "file_path": "uploads/663bbe9a-1f04-499f-b1bf-188952bdff48_person_40.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

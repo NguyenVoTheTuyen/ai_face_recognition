@@ -1,0 +1,19 @@
+{
+  "name": "Lê Thị KKK",
+  "description": "Nhân viên Kinh doanh - Phó giám đốc (ID: 62)",
+  "email": "lê.thị.kkk@demo.com",
+  "phone": "0900000062",
+  "department": "Kinh doanh",
+  "position": "Phó giám đốc",
+  "upload_time": 1758477804.439302,
+  "file_path": "uploads/c8cfc596-0b58-448f-bf01-03402e9abf29_person_62.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Thái Văn X",
+      "confidence": 0.7102440893650055
+    }
+  ]
+}

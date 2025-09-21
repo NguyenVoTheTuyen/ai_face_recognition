@@ -1,0 +1,19 @@
+{
+  "name": "Phùng Minh QQQQQQ",
+  "description": "Nhân viên Công nghệ thông tin - Kỹ sư (ID: 146)",
+  "email": "phùng.minh.qqqqqq@sample.com",
+  "phone": "0900000146",
+  "department": "Công nghệ thông tin",
+  "position": "Kỹ sư",
+  "upload_time": 1758477989.6540642,
+  "file_path": "uploads/72cc4aca-4100-4c49-af9b-7189e894b3bd_person_146.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

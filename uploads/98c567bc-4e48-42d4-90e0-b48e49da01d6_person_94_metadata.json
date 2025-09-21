@@ -1,0 +1,19 @@
+{
+  "name": "Đỗ Thị QQQQ",
+  "description": "Nhân viên Logistics - Nhân viên (ID: 94)",
+  "email": "đỗ.thị.qqqq@sample.com",
+  "phone": "0900000094",
+  "department": "Logistics",
+  "position": "Nhân viên",
+  "upload_time": 1758477876.281218,
+  "file_path": "uploads/98c567bc-4e48-42d4-90e0-b48e49da01d6_person_94.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

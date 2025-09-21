@@ -1,0 +1,19 @@
+{
+  "name": "Tôn Văn GGG",
+  "description": "Nhân viên Vận hành - Trưởng nhóm (ID: 58)",
+  "email": "tôn.văn.ggg@mock.com",
+  "phone": "0900000058",
+  "department": "Vận hành",
+  "position": "Trưởng nhóm",
+  "upload_time": 1758477796.7046819,
+  "file_path": "uploads/45be656c-b773-471b-8ae5-e987628d6c58_person_58.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

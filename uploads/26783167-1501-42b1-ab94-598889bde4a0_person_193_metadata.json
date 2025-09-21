@@ -1,0 +1,19 @@
+{
+  "name": "Dương Hồng L",
+  "description": "Nhân viên An toàn lao động - Kỹ sư (ID: 193)",
+  "email": "dương.hồng.l@mock.com",
+  "phone": "0900000193",
+  "department": "An toàn lao động",
+  "position": "Kỹ sư",
+  "upload_time": 1758478097.474207,
+  "file_path": "uploads/26783167-1501-42b1-ab94-598889bde4a0_person_193.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Võ Thị PPP",
+      "confidence": 0.700026735663414
+    }
+  ]
+}

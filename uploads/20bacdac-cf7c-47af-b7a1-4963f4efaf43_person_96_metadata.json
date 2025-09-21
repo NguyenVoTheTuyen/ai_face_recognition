@@ -1,0 +1,19 @@
+{
+  "name": "Hà Thị SSSS",
+  "description": "Nhân viên Kế toán - Quản lý dự án (ID: 96)",
+  "email": "hà.thị.ssss@yahoo.com",
+  "phone": "0900000096",
+  "department": "Kế toán",
+  "position": "Quản lý dự án",
+  "upload_time": 1758477881.301742,
+  "file_path": "uploads/20bacdac-cf7c-47af-b7a1-4963f4efaf43_person_96.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Tăng Thị KKKK",
+      "confidence": 0.7085593044757843
+    }
+  ]
+}

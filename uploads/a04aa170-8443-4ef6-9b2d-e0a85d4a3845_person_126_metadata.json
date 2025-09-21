@@ -1,0 +1,19 @@
+{
+  "name": "Vũ Minh WWWWW",
+  "description": "Nhân viên Bảo trì - Nhân viên (ID: 126)",
+  "email": "vũ.minh.wwwww@gmail.com",
+  "phone": "0900000126",
+  "department": "Bảo trì",
+  "position": "Nhân viên",
+  "upload_time": 1758477943.7564712,
+  "file_path": "uploads/a04aa170-8443-4ef6-9b2d-e0a85d4a3845_person_126.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Dương Văn JJ",
+      "confidence": 0.7700214087963104
+    }
+  ]
+}

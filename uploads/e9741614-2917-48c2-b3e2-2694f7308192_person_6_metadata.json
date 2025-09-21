@@ -1,0 +1,19 @@
+{
+  "name": "Vũ Văn G",
+  "description": "Nhân viên Chất lượng - Quản lý dự án (ID: 6)",
+  "email": "vũ.văn.g@gmail.com",
+  "phone": "0900000006",
+  "department": "Chất lượng",
+  "position": "Quản lý dự án",
+  "upload_time": 1758477686.45962,
+  "file_path": "uploads/e9741614-2917-48c2-b3e2-2694f7308192_person_6.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

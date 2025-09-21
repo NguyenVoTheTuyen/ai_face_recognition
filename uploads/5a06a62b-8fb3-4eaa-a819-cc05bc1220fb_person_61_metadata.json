@@ -1,0 +1,19 @@
+{
+  "name": "Trần Thị JJJ",
+  "description": "Nhân viên Nghiên cứu phát triển - Phân tích viên (ID: 61)",
+  "email": "trần.thị.jjj@example.com",
+  "phone": "0900000061",
+  "department": "Nghiên cứu phát triển",
+  "position": "Phân tích viên",
+  "upload_time": 1758477801.8849669,
+  "file_path": "uploads/5a06a62b-8fb3-4eaa-a819-cc05bc1220fb_person_61.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

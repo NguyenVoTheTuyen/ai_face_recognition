@@ -1,0 +1,19 @@
+{
+  "name": "Lương Minh IIIIII",
+  "description": "Nhân viên An toàn lao động - Giám đốc (ID: 138)",
+  "email": "lương.minh.iiiiii@sample.com",
+  "phone": "0900000138",
+  "department": "An toàn lao động",
+  "position": "Giám đốc",
+  "upload_time": 1758477969.047578,
+  "file_path": "uploads/24adb5bd-2916-4be9-8d17-b598b6f260ee_person_138.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

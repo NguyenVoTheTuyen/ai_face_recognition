@@ -1,0 +1,375 @@
+{
+  "total_people": 200,
+  "success_count": 127,
+  "failed_count": 73,
+  "success_rate": 63.5,
+  "total_time_minutes": 7.34662170012792,
+  "failed_people": [
+    {
+      "id": 9,
+      "name": "Bùi Văn J",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 10,
+      "name": "Đỗ Văn K",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 15,
+      "name": "Đinh Văn P",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 17,
+      "name": "Tô Văn R",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 24,
+      "name": "Đoàn Văn Y",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 25,
+      "name": "Hà Văn Z",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 26,
+      "name": "Phùng Văn AA",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 27,
+      "name": "Vương Văn BB",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 28,
+      "name": "Tăng Văn CC",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 33,
+      "name": "Đoàn Văn HH",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 36,
+      "name": "Hà Văn KK",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 42,
+      "name": "Phạm Văn QQ",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 43,
+      "name": "Phan Văn RR",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 44,
+      "name": "Quách Văn SS",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 45,
+      "name": "Tăng Văn TT",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 49,
+      "name": "Vũ Văn XX",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 52,
+      "name": "Cao Văn AAA",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 53,
+      "name": "Đặng Văn BBB",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 60,
+      "name": "Nguyễn Thị III",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 65,
+      "name": "Phan Thị NNN",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 66,
+      "name": "Vũ Thị OOO",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 73,
+      "name": "Dương Thị VVV",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 74,
+      "name": "Lý Thị WWW",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 79,
+      "name": "Cao Thị BBBB",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 82,
+      "name": "Tôn Thị EEEE",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 84,
+      "name": "Đoàn Thị GGGG",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 87,
+      "name": "Vương Thị JJJJ",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 90,
+      "name": "Bạch Thị MMMM",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 93,
+      "name": "Đoàn Thị PPPP",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 95,
+      "name": "Dương Thị RRRR",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 98,
+      "name": "Lê Thị UUUU",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 100,
+      "name": "Mai Thị WWWW",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 108,
+      "name": "Võ Thị EEEEE",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 111,
+      "name": "Bùi Thị HHHHH",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 112,
+      "name": "Cao Thị IIIII",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 114,
+      "name": "Hoàng Thị KKKKK",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 118,
+      "name": "Tôn Thị OOOOO",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 119,
+      "name": "Bạch Thị PPPPP",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 121,
+      "name": "Trần Minh RRRRR",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 122,
+      "name": "Lê Minh SSSSS",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 124,
+      "name": "Hoàng Minh UUUUU",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 125,
+      "name": "Phan Minh VVVVV",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 127,
+      "name": "Võ Minh XXXXX",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 129,
+      "name": "Bùi Minh ZZZZZ",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 131,
+      "name": "Hồ Minh BBBBBB",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 134,
+      "name": "Lý Minh EEEEEE",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 135,
+      "name": "Đinh Minh FFFFFF",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 148,
+      "name": "Tăng Minh SSSSSS",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 150,
+      "name": "Bạch Minh UUUUUU",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 151,
+      "name": "Chu Minh VVVVVV",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 153,
+      "name": "Đoàn Minh XXXXXX",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 154,
+      "name": "Đỗ Minh YYYYYY",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 155,
+      "name": "Dương Minh ZZZZZZ",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 157,
+      "name": "Hồ Minh BBBBBBB",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 159,
+      "name": "Lý Minh DDDDDDD",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 160,
+      "name": "Mai Minh EEEEEEE",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 161,
+      "name": "Ngô Minh FFFFFFF",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 164,
+      "name": "Quách Minh IIIIIII",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 165,
+      "name": "Tăng Minh JJJJJJJ",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 166,
+      "name": "Tô Minh KKKKKKK",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 169,
+      "name": "Vũ Minh NNNNNNN",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 170,
+      "name": "Vương Minh OOOOOOO",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 173,
+      "name": "Đặng Minh RRRRRRR",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 175,
+      "name": "Lâm Minh TTTTTTT",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 177,
+      "name": "Thái Minh VVVVVVV",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 178,
+      "name": "Tôn Minh WWWWWWW",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 181,
+      "name": "Trần Hồng ZZZZZZZ",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 184,
+      "name": "Hoàng Hồng C",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 186,
+      "name": "Vũ Hồng E",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 190,
+      "name": "Đỗ Hồng I",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 192,
+      "name": "Ngô Hồng K",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 196,
+      "name": "Đào Hồng O",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    },
+    {
+      "id": 200,
+      "name": "Mai Hồng S",
+      "error": "Không tìm thấy khuôn mặt trong ảnh"
+    }
+  ],
+  "timestamp": "2025-09-22T01:08:32.506588"
+}

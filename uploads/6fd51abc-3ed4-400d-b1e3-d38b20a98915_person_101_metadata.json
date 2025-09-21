@@ -1,0 +1,19 @@
+{
+  "name": "Ngô Thị XXXX",
+  "description": "Nhân viên Kinh doanh - Kỹ sư (ID: 101)",
+  "email": "ngô.thị.xxxx@company.com",
+  "phone": "0900000101",
+  "department": "Kinh doanh",
+  "position": "Kỹ sư",
+  "upload_time": 1758477892.9868631,
+  "file_path": "uploads/6fd51abc-3ed4-400d-b1e3-d38b20a98915_person_101.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Vũ Văn G",
+      "confidence": 0.7373880743980408
+    }
+  ]
+}

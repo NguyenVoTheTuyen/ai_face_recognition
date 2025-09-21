@@ -1,0 +1,19 @@
+{
+  "name": "Hồ Thị TTTT",
+  "description": "Nhân viên Vận hành - Kỹ sư (ID: 97)",
+  "email": "hồ.thị.tttt@company.com",
+  "phone": "0900000097",
+  "department": "Vận hành",
+  "position": "Kỹ sư",
+  "upload_time": 1758477883.773268,
+  "file_path": "uploads/7e0eee76-2fb0-4145-b1d5-b83d42c7895b_person_97.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

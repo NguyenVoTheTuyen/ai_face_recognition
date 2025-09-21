@@ -1,0 +1,19 @@
+{
+  "name": "Lâm Minh LLLLLL",
+  "description": "Nhân viên Công nghệ thông tin - Chuyên gia (ID: 141)",
+  "email": "lâm.minh.llllll@mock.com",
+  "phone": "0900000141",
+  "department": "Công nghệ thông tin",
+  "position": "Chuyên gia",
+  "upload_time": 1758477976.467745,
+  "file_path": "uploads/003f8784-8019-4ae0-bffe-18ae6fc1b8b8_person_141.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

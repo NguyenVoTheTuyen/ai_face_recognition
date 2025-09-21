@@ -1,0 +1,19 @@
+{
+  "name": "Lê Minh CCCCCCC",
+  "description": "Nhân viên Logistics - Nhân viên (ID: 158)",
+  "email": "lê.minh.ccccccc@example.com",
+  "phone": "0900000158",
+  "department": "Logistics",
+  "position": "Nhân viên",
+  "upload_time": 1758478017.731783,
+  "file_path": "uploads/0876eb8b-9b3f-4784-bfd7-122c56a96cef_person_158.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Ngô Thị UUU",
+      "confidence": 0.7223951667547226
+    }
+  ]
+}

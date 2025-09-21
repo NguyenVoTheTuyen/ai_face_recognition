@@ -1,0 +1,19 @@
+{
+  "name": "Chu Thị NNNN",
+  "description": "Nhân viên Marketing - Giám đốc (ID: 91)",
+  "email": "chu.thị.nnnn@test.com",
+  "phone": "0900000091",
+  "department": "Marketing",
+  "position": "Giám đốc",
+  "upload_time": 1758477868.545682,
+  "file_path": "uploads/13b200df-0b00-486b-85a0-351b3b08b64d_person_91.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

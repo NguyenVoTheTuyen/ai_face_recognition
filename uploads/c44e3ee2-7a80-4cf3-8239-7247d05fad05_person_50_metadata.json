@@ -1,0 +1,19 @@
+{
+  "name": "Vương Văn YY",
+  "description": "Nhân viên Nghiên cứu phát triển - Trưởng nhóm (ID: 50)",
+  "email": "vương.văn.yy@sample.com",
+  "phone": "0900000050",
+  "department": "Nghiên cứu phát triển",
+  "position": "Trưởng nhóm",
+  "upload_time": 1758477777.512039,
+  "file_path": "uploads/c44e3ee2-7a80-4cf3-8239-7247d05fad05_person_50.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

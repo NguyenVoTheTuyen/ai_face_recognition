@@ -1,0 +1,19 @@
+{
+  "name": "Đoàn Minh OOOOOO",
+  "description": "Nhân viên Kinh doanh - Trưởng nhóm (ID: 144)",
+  "email": "đoàn.minh.oooooo@hotmail.com",
+  "phone": "0900000144",
+  "department": "Kinh doanh",
+  "position": "Trưởng nhóm",
+  "upload_time": 1758477984.390197,
+  "file_path": "uploads/7ffdf521-b243-4ada-8462-0be536432a5d_person_144.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Hà Thị SSSS",
+      "confidence": 0.7046854943037033
+    }
+  ]
+}

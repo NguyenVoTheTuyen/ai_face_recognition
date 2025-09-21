@@ -1,0 +1,19 @@
+{
+  "name": "Mai Văn U",
+  "description": "Nhân viên Nghiên cứu phát triển - Chuyên gia (ID: 20)",
+  "email": "mai.văn.u@fake.com",
+  "phone": "0900000020",
+  "department": "Nghiên cứu phát triển",
+  "position": "Chuyên gia",
+  "upload_time": 1758477715.3121018,
+  "file_path": "uploads/200886df-6ff9-4838-b054-73ed3c17e252_person_20.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

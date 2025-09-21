@@ -1,0 +1,19 @@
+{
+  "name": "Võ Thị PPP",
+  "description": "Nhân viên Sản xuất - Tư vấn (ID: 67)",
+  "email": "võ.thị.ppp@demo.com",
+  "phone": "0900000067",
+  "department": "Sản xuất",
+  "position": "Tư vấn",
+  "upload_time": 1758477814.749917,
+  "file_path": "uploads/b9096939-e984-445e-9356-584853c91f06_person_67.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

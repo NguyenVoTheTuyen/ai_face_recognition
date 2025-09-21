@@ -1,0 +1,19 @@
+{
+  "name": "Lý Văn NN",
+  "description": "Nhân viên Chất lượng - Cố vấn (ID: 39)",
+  "email": "lý.văn.nn@company.com",
+  "phone": "0900000039",
+  "department": "Chất lượng",
+  "position": "Cố vấn",
+  "upload_time": 1758477754.972084,
+  "file_path": "uploads/afd9140e-ea60-4b97-9bad-adfd89da64c9_person_39.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

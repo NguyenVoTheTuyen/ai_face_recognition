@@ -1,0 +1,19 @@
+{
+  "name": "Hoàng Minh SSSSSSS",
+  "description": "Nhân viên Tài chính - Giám đốc (ID: 174)",
+  "email": "hoàng.minh.sssssss@company.com",
+  "phone": "0900000174",
+  "department": "Tài chính",
+  "position": "Giám đốc",
+  "upload_time": 1758478054.835149,
+  "file_path": "uploads/dd1df8ba-c272-4dfa-8bda-c78ee611c892_person_174.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Cao Văn T",
+      "confidence": 0.7187094688415527
+    }
+  ]
+}

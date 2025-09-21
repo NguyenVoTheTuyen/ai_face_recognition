@@ -1,0 +1,19 @@
+{
+  "name": "Lâm Thị DDDD",
+  "description": "Nhân viên Sản xuất - Phân tích viên (ID: 81)",
+  "email": "lâm.thị.dddd@test.com",
+  "phone": "0900000081",
+  "department": "Sản xuất",
+  "position": "Phân tích viên",
+  "upload_time": 1758477846.9349601,
+  "file_path": "uploads/549c54a9-3cd3-4deb-8fa2-fe8ae38c3160_person_81.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

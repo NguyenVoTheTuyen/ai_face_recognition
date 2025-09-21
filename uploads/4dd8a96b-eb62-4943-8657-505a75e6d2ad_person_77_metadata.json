@@ -1,0 +1,19 @@
+{
+  "name": "Tô Thị ZZZ",
+  "description": "Nhân viên Kinh doanh - Kỹ thuật viên (ID: 77)",
+  "email": "tô.thị.zzz@demo.com",
+  "phone": "0900000077",
+  "department": "Kinh doanh",
+  "position": "Kỹ thuật viên",
+  "upload_time": 1758477836.967614,
+  "file_path": "uploads/4dd8a96b-eb62-4943-8657-505a75e6d2ad_person_77.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

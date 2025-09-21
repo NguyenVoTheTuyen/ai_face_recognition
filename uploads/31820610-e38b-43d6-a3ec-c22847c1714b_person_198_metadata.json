@@ -1,0 +1,19 @@
+{
+  "name": "Lương Hồng Q",
+  "description": "Nhân viên Đào tạo - Thực tập sinh (ID: 198)",
+  "email": "lương.hồng.q@sample.com",
+  "phone": "0900000198",
+  "department": "Đào tạo",
+  "position": "Thực tập sinh",
+  "upload_time": 1758478108.084685,
+  "file_path": "uploads/31820610-e38b-43d6-a3ec-c22847c1714b_person_198.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

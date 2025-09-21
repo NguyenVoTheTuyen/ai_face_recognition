@@ -1,0 +1,19 @@
+{
+  "name": "Phan Văn F",
+  "description": "Nhân viên Nhân sự - Kỹ sư (ID: 5)",
+  "email": "phan.văn.f@sample.com",
+  "phone": "0900000005",
+  "department": "Nhân sự",
+  "position": "Kỹ sư",
+  "upload_time": 1758477683.412821,
+  "file_path": "uploads/22596b3a-188c-4176-af3e-dbeb1094ae61_person_5.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

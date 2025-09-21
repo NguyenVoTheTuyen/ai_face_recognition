@@ -1,0 +1,19 @@
+{
+  "name": "Lý Thị VVVV",
+  "description": "Nhân viên Đào tạo - Trưởng phòng (ID: 99)",
+  "email": "lý.thị.vvvv@company.com",
+  "phone": "0900000099",
+  "department": "Đào tạo",
+  "position": "Trưởng phòng",
+  "upload_time": 1758477888.860336,
+  "file_path": "uploads/740f8150-d677-4f13-baa2-3f8311ddf46b_person_99.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Phạm Văn D",
+      "confidence": 0.7174245119094849
+    }
+  ]
+}

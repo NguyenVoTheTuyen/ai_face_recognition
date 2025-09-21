@@ -1,0 +1,19 @@
+{
+  "name": "Hồ Văn L",
+  "description": "Nhân viên Công nghệ thông tin - Trưởng nhóm (ID: 11)",
+  "email": "hồ.văn.l@mock.com",
+  "phone": "0900000011",
+  "department": "Công nghệ thông tin",
+  "position": "Trưởng nhóm",
+  "upload_time": 1758477697.596152,
+  "file_path": "uploads/bddf4aca-1b26-40b2-8d5e-2582e8edda29_person_11.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

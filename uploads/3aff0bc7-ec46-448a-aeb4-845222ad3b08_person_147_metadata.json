@@ -1,0 +1,19 @@
+{
+  "name": "Vương Minh RRRRRR",
+  "description": "Nhân viên Sản xuất - Trưởng phòng (ID: 147)",
+  "email": "vương.minh.rrrrrr@fake.com",
+  "phone": "0900000147",
+  "department": "Sản xuất",
+  "position": "Trưởng phòng",
+  "upload_time": 1758477992.225921,
+  "file_path": "uploads/3aff0bc7-ec46-448a-aeb4-845222ad3b08_person_147.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

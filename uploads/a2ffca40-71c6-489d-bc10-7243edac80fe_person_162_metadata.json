@@ -1,0 +1,19 @@
+{
+  "name": "Phạm Minh GGGGGGG",
+  "description": "Nhân viên Chất lượng - Nhân viên (ID: 162)",
+  "email": "phạm.minh.ggggggg@company.com",
+  "phone": "0900000162",
+  "department": "Chất lượng",
+  "position": "Nhân viên",
+  "upload_time": 1758478027.036972,
+  "file_path": "uploads/a2ffca40-71c6-489d-bc10-7243edac80fe_person_162.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

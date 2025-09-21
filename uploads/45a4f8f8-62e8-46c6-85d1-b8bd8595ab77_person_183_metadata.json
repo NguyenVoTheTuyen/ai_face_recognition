@@ -1,0 +1,19 @@
+{
+  "name": "Phạm Hồng B",
+  "description": "Nhân viên Vận hành - Chuyên viên (ID: 183)",
+  "email": "phạm.hồng.b@fake.com",
+  "phone": "0900000183",
+  "department": "Vận hành",
+  "position": "Chuyên viên",
+  "upload_time": 1758478077.3230011,
+  "file_path": "uploads/45a4f8f8-62e8-46c6-85d1-b8bd8595ab77_person_183.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

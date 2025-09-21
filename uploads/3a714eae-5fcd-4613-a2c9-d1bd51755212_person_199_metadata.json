@@ -1,0 +1,19 @@
+{
+  "name": "Cao Hồng R",
+  "description": "Nhân viên Tài chính - Chuyên viên (ID: 199)",
+  "email": "cao.hồng.r@fake.com",
+  "phone": "0900000199",
+  "department": "Tài chính",
+  "position": "Chuyên viên",
+  "upload_time": 1758478110.1918972,
+  "file_path": "uploads/3a714eae-5fcd-4613-a2c9-d1bd51755212_person_199.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

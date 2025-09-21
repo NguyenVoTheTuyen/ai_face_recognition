@@ -1,0 +1,19 @@
+{
+  "name": "Phùng Văn EEE",
+  "description": "Nhân viên An toàn lao động - Nhân viên (ID: 56)",
+  "email": "phùng.văn.eee@demo.com",
+  "phone": "0900000056",
+  "department": "An toàn lao động",
+  "position": "Nhân viên",
+  "upload_time": 1758477792.272224,
+  "file_path": "uploads/dff85559-d0ec-4858-8491-3ede2c815efc_person_56.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Võ Văn H",
+      "confidence": 0.7179348468780518
+    }
+  ]
+}

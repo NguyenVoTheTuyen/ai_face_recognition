@@ -1,0 +1,19 @@
+{
+  "name": "Ngô Văn M",
+  "description": "Nhân viên Vận hành - Thực tập sinh (ID: 12)",
+  "email": "ngô.văn.m@fake.com",
+  "phone": "0900000012",
+  "department": "Vận hành",
+  "position": "Thực tập sinh",
+  "upload_time": 1758477699.07367,
+  "file_path": "uploads/e8abe5fe-6676-47ad-b6d5-577c28a2eff8_person_12.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

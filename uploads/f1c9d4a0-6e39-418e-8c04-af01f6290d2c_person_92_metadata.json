@@ -1,0 +1,19 @@
+{
+  "name": "Đinh Thị OOOO",
+  "description": "Nhân viên Kế toán - Thực tập sinh (ID: 92)",
+  "email": "đinh.thị.oooo@test.com",
+  "phone": "0900000092",
+  "department": "Kế toán",
+  "position": "Thực tập sinh",
+  "upload_time": 1758477871.514217,
+  "file_path": "uploads/f1c9d4a0-6e39-418e-8c04-af01f6290d2c_person_92.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Lý Văn O",
+      "confidence": 0.7000017166137695
+    }
+  ]
+}

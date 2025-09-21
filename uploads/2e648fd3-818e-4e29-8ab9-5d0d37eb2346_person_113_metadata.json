@@ -1,0 +1,19 @@
+{
+  "name": "Đặng Thị JJJJJ",
+  "description": "Nhân viên Nhân sự - Tư vấn (ID: 113)",
+  "email": "đặng.thị.jjjjj@yahoo.com",
+  "phone": "0900000113",
+  "department": "Nhân sự",
+  "position": "Tư vấn",
+  "upload_time": 1758477916.7109911,
+  "file_path": "uploads/2e648fd3-818e-4e29-8ab9-5d0d37eb2346_person_113.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

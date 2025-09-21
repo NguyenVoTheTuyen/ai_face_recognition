@@ -1,0 +1,19 @@
+{
+  "name": "Bùi Thị RRR",
+  "description": "Nhân viên Công nghệ thông tin - Chuyên gia (ID: 69)",
+  "email": "bùi.thị.rrr@sample.com",
+  "phone": "0900000069",
+  "department": "Công nghệ thông tin",
+  "position": "Chuyên gia",
+  "upload_time": 1758477819.144046,
+  "file_path": "uploads/9ee5182d-fa1c-4ea4-bac0-167822934ac1_person_69.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

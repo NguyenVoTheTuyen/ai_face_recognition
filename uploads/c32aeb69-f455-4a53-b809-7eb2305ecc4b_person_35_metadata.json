@@ -1,0 +1,19 @@
+{
+  "name": "Dương Văn JJ",
+  "description": "Nhân viên Kinh doanh - Trưởng phòng (ID: 35)",
+  "email": "dương.văn.jj@demo.com",
+  "phone": "0900000035",
+  "department": "Kinh doanh",
+  "position": "Trưởng phòng",
+  "upload_time": 1758477746.60682,
+  "file_path": "uploads/c32aeb69-f455-4a53-b809-7eb2305ecc4b_person_35.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

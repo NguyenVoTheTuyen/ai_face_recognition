@@ -1,0 +1,19 @@
+{
+  "name": "Mai Thị CCCC",
+  "description": "Nhân viên Sản xuất - Chuyên gia (ID: 80)",
+  "email": "mai.thị.cccc@yahoo.com",
+  "phone": "0900000080",
+  "department": "Sản xuất",
+  "position": "Chuyên gia",
+  "upload_time": 1758477844.5171788,
+  "file_path": "uploads/add91d46-7bd4-4d86-ae2e-e2597db4d07c_person_80.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

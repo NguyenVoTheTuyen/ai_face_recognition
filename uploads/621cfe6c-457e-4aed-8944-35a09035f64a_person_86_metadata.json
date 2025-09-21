@@ -1,0 +1,19 @@
+{
+  "name": "Phùng Thị IIII",
+  "description": "Nhân viên Đào tạo - Kỹ sư (ID: 86)",
+  "email": "phùng.thị.iiii@gmail.com",
+  "phone": "0900000086",
+  "department": "Đào tạo",
+  "position": "Kỹ sư",
+  "upload_time": 1758477857.290719,
+  "file_path": "uploads/621cfe6c-457e-4aed-8944-35a09035f64a_person_86.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

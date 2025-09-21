@@ -1,0 +1,19 @@
+{
+  "name": "Thái Thị FFFF",
+  "description": "Nhân viên Công nghệ thông tin - Trưởng phòng (ID: 83)",
+  "email": "thái.thị.ffff@fake.com",
+  "phone": "0900000083",
+  "department": "Công nghệ thông tin",
+  "position": "Trưởng phòng",
+  "upload_time": 1758477851.741101,
+  "file_path": "uploads/74f77104-f956-44e5-8281-18b2262e1ae2_person_83.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

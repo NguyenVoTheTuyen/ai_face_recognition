@@ -1,0 +1,19 @@
+{
+  "name": "Quách Thị LLLL",
+  "description": "Nhân viên Đào tạo - Tư vấn (ID: 89)",
+  "email": "quách.thị.llll@gmail.com",
+  "phone": "0900000089",
+  "department": "Đào tạo",
+  "position": "Tư vấn",
+  "upload_time": 1758477864.198911,
+  "file_path": "uploads/cf3fb5f4-2203-4bb1-9d0d-ee8c3f99b77b_person_89.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

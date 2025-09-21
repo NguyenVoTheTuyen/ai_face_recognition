@@ -1,0 +1,19 @@
+{
+  "name": "Phùng Minh UUUUUUU",
+  "description": "Nhân viên An toàn lao động - Nhân viên (ID: 176)",
+  "email": "phùng.minh.uuuuuuu@test.com",
+  "phone": "0900000176",
+  "department": "An toàn lao động",
+  "position": "Nhân viên",
+  "upload_time": 1758478060.0128791,
+  "file_path": "uploads/1bd8d5d9-ef54-4ee3-9539-0763d81cf98c_person_176.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

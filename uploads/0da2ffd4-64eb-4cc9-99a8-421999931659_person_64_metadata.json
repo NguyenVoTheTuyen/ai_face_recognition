@@ -1,0 +1,19 @@
+{
+  "name": "Hoàng Thị MMM",
+  "description": "Nhân viên Nghiên cứu phát triển - Kỹ sư (ID: 64)",
+  "email": "hoàng.thị.mmm@yahoo.com",
+  "phone": "0900000064",
+  "department": "Nghiên cứu phát triển",
+  "position": "Kỹ sư",
+  "upload_time": 1758477808.9717062,
+  "file_path": "uploads/0da2ffd4-64eb-4cc9-99a8-421999931659_person_64.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

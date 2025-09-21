@@ -1,0 +1,19 @@
+{
+  "name": "Hà Minh PPPPPP",
+  "description": "Nhân viên Nghiên cứu phát triển - Trưởng phòng (ID: 145)",
+  "email": "hà.minh.pppppp@yahoo.com",
+  "phone": "0900000145",
+  "department": "Nghiên cứu phát triển",
+  "position": "Trưởng phòng",
+  "upload_time": 1758477986.9754,
+  "file_path": "uploads/6ea3d9e6-3414-40f5-bed8-d8dd1625464d_person_145.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

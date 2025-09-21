@@ -1,0 +1,19 @@
+{
+  "name": "Hồ Thị TTT",
+  "description": "Nhân viên Pháp chế - Chuyên gia (ID: 71)",
+  "email": "hồ.thị.ttt@company.com",
+  "phone": "0900000071",
+  "department": "Pháp chế",
+  "position": "Chuyên gia",
+  "upload_time": 1758477822.94173,
+  "file_path": "uploads/74b3273e-7bb9-4c6f-8067-d4ca740d6e1e_person_71.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Bùi Văn ZZ",
+  "description": "Nhân viên Kế toán - Chuyên gia (ID: 51)",
+  "email": "bùi.văn.zz@fake.com",
+  "phone": "0900000051",
+  "department": "Kế toán",
+  "position": "Chuyên gia",
+  "upload_time": 1758477780.029284,
+  "file_path": "uploads/71cfb089-1401-4f1e-8920-1940e9797878_person_51.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Lương Văn S",
+  "description": "Nhân viên Pháp chế - Cố vấn (ID: 18)",
+  "email": "lương.văn.s@test.com",
+  "phone": "0900000018",
+  "department": "Pháp chế",
+  "position": "Cố vấn",
+  "upload_time": 1758477712.046443,
+  "file_path": "uploads/57c9fed6-eecb-441d-a1d4-5cf288b9513d_person_18.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

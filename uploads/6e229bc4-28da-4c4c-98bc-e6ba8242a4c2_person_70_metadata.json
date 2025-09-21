@@ -1,0 +1,19 @@
+{
+  "name": "Đỗ Thị SSS",
+  "description": "Nhân viên Bảo trì - Phân tích viên (ID: 70)",
+  "email": "đỗ.thị.sss@gmail.com",
+  "phone": "0900000070",
+  "department": "Bảo trì",
+  "position": "Phân tích viên",
+  "upload_time": 1758477820.3666098,
+  "file_path": "uploads/6e229bc4-28da-4c4c-98bc-e6ba8242a4c2_person_70.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

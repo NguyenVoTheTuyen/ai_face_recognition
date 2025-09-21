@@ -1,0 +1,19 @@
+{
+  "name": "Trần Văn B",
+  "description": "Nhân viên Tài chính - Trưởng phòng (ID: 1)",
+  "email": "trần.văn.b@yahoo.com",
+  "phone": "0900000001",
+  "department": "Tài chính",
+  "position": "Trưởng phòng",
+  "upload_time": 1758477673.982378,
+  "file_path": "uploads/5acb8b63-c83a-4c75-b36b-869ba3c20834_person_1.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

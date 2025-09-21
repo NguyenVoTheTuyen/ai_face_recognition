@@ -1,0 +1,19 @@
+{
+  "name": "Võ Văn H",
+  "description": "Nhân viên Logistics - Trưởng phòng (ID: 7)",
+  "email": "võ.văn.h@demo.com",
+  "phone": "0900000007",
+  "department": "Logistics",
+  "position": "Trưởng phòng",
+  "upload_time": 1758477689.155293,
+  "file_path": "uploads/e3de20c8-df69-40da-99f4-5be43abe95ad_person_7.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

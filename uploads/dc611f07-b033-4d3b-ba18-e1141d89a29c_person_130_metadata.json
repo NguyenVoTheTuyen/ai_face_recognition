@@ -1,0 +1,19 @@
+{
+  "name": "Đỗ Minh AAAAAA",
+  "description": "Nhân viên Kế toán - Kỹ sư (ID: 130)",
+  "email": "đỗ.minh.aaaaaa@company.com",
+  "phone": "0900000130",
+  "department": "Kế toán",
+  "position": "Kỹ sư",
+  "upload_time": 1758477952.171015,
+  "file_path": "uploads/dc611f07-b033-4d3b-ba18-e1141d89a29c_person_130.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Tô Thị CCCCC",
+  "description": "Nhân viên Marketing - Kỹ sư (ID: 106)",
+  "email": "tô.thị.ccccc@gmail.com",
+  "phone": "0900000106",
+  "department": "Marketing",
+  "position": "Kỹ sư",
+  "upload_time": 1758477903.3397021,
+  "file_path": "uploads/1d86a8c3-4ace-438e-a205-09d3ceb5d6ea_person_106.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Hà Thị SSSS",
+      "confidence": 0.7251902222633362
+    }
+  ]
+}

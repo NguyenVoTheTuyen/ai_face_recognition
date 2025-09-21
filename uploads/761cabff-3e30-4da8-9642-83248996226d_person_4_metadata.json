@@ -1,0 +1,19 @@
+{
+  "name": "Hoàng Văn E",
+  "description": "Nhân viên Kế toán - Tư vấn (ID: 4)",
+  "email": "hoàng.văn.e@company.com",
+  "phone": "0900000004",
+  "department": "Kế toán",
+  "position": "Tư vấn",
+  "upload_time": 1758477681.3830621,
+  "file_path": "uploads/761cabff-3e30-4da8-9642-83248996226d_person_4.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

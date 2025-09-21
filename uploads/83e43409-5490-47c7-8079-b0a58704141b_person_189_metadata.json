@@ -1,0 +1,19 @@
+{
+  "name": "Bùi Hồng H",
+  "description": "Nhân viên Nhân sự - Kỹ sư (ID: 189)",
+  "email": "bùi.hồng.h@mock.com",
+  "phone": "0900000189",
+  "department": "Nhân sự",
+  "position": "Kỹ sư",
+  "upload_time": 1758478089.056074,
+  "file_path": "uploads/83e43409-5490-47c7-8079-b0a58704141b_person_189.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

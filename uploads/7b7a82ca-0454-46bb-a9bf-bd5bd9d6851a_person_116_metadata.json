@@ -1,0 +1,19 @@
+{
+  "name": "Phùng Thị MMMMM",
+  "description": "Nhân viên Kế toán - Phân tích viên (ID: 116)",
+  "email": "phùng.thị.mmmmm@sample.com",
+  "phone": "0900000116",
+  "department": "Kế toán",
+  "position": "Phân tích viên",
+  "upload_time": 1758477922.521657,
+  "file_path": "uploads/7b7a82ca-0454-46bb-a9bf-bd5bd9d6851a_person_116.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

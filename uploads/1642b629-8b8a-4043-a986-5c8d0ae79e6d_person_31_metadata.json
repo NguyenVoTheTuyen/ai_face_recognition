@@ -1,0 +1,19 @@
+{
+  "name": "Chu Văn FF",
+  "description": "Nhân viên Sản xuất - Tư vấn (ID: 31)",
+  "email": "chu.văn.ff@sample.com",
+  "phone": "0900000031",
+  "department": "Sản xuất",
+  "position": "Tư vấn",
+  "upload_time": 1758477738.634249,
+  "file_path": "uploads/1642b629-8b8a-4043-a986-5c8d0ae79e6d_person_31.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

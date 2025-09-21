@@ -1,0 +1,19 @@
+{
+  "name": "Đào Văn Q",
+  "description": "Nhân viên Logistics - Phó giám đốc (ID: 16)",
+  "email": "đào.văn.q@demo.com",
+  "phone": "0900000016",
+  "department": "Logistics",
+  "position": "Phó giám đốc",
+  "upload_time": 1758477708.1004648,
+  "file_path": "uploads/48c45ebb-4d5a-402b-8222-1e4ff8f2d95b_person_16.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

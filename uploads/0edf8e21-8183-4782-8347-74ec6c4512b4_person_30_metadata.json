@@ -1,0 +1,19 @@
+{
+  "name": "Bạch Văn EE",
+  "description": "Nhân viên Nhân sự - Phó giám đốc (ID: 30)",
+  "email": "bạch.văn.ee@demo.com",
+  "phone": "0900000030",
+  "department": "Nhân sự",
+  "position": "Phó giám đốc",
+  "upload_time": 1758477736.4390268,
+  "file_path": "uploads/0edf8e21-8183-4782-8347-74ec6c4512b4_person_30.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

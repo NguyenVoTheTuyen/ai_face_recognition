@@ -1,0 +1,19 @@
+{
+  "name": "Quách Thị AAAAA",
+  "description": "Nhân viên Bảo trì - Chuyên viên (ID: 104)",
+  "email": "quách.thị.aaaaa@yahoo.com",
+  "phone": "0900000104",
+  "department": "Bảo trì",
+  "position": "Chuyên viên",
+  "upload_time": 1758477899.129791,
+  "file_path": "uploads/11218c83-89a0-45d3-aaf1-38f96486746a_person_104.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

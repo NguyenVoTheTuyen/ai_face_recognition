@@ -1,0 +1,19 @@
+{
+  "name": "Nguyễn Hồng YYYYYYY",
+  "description": "Nhân viên Công nghệ thông tin - Quản lý dự án (ID: 180)",
+  "email": "nguyễn.hồng.yyyyyyy@test.com",
+  "phone": "0900000180",
+  "department": "Công nghệ thông tin",
+  "position": "Quản lý dự án",
+  "upload_time": 1758478070.181087,
+  "file_path": "uploads/ad5d72a4-9e4b-4928-8594-e03b09411077_person_180.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Quách Thị AAAAA",
+      "confidence": 0.7116838991641998
+    }
+  ]
+}

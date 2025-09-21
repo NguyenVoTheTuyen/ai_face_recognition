@@ -1,0 +1,19 @@
+{
+  "name": "Phan Thị ZZZZ",
+  "description": "Nhân viên Marketing - Giám đốc (ID: 103)",
+  "email": "phan.thị.zzzz@yahoo.com",
+  "phone": "0900000103",
+  "department": "Marketing",
+  "position": "Giám đốc",
+  "upload_time": 1758477897.0918982,
+  "file_path": "uploads/bd4d4a43-732c-4307-9e45-8177b91a7750_person_103.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

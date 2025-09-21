@@ -1,0 +1,19 @@
+{
+  "name": "Phạm Thị YYYY",
+  "description": "Nhân viên An toàn lao động - Quản lý dự án (ID: 102)",
+  "email": "phạm.thị.yyyy@hotmail.com",
+  "phone": "0900000102",
+  "department": "An toàn lao động",
+  "position": "Quản lý dự án",
+  "upload_time": 1758477895.057633,
+  "file_path": "uploads/75486c1d-6997-4c6d-a3c1-aa50c74c154c_person_102.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

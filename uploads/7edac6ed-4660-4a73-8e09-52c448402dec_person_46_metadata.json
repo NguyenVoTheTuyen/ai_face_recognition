@@ -1,0 +1,19 @@
+{
+  "name": "Tô Văn UU",
+  "description": "Nhân viên Chất lượng - Thực tập sinh (ID: 46)",
+  "email": "tô.văn.uu@hotmail.com",
+  "phone": "0900000046",
+  "department": "Chất lượng",
+  "position": "Thực tập sinh",
+  "upload_time": 1758477767.698966,
+  "file_path": "uploads/7edac6ed-4660-4a73-8e09-52c448402dec_person_46.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+RTSP_URL = "rtsp://admin:L2568AB5@192.168.15.160:554/cam/realmonitor?channel=1&subtype=0&unicast=true&proto=Onvif"

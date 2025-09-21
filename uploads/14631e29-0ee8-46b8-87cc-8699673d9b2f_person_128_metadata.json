@@ -1,0 +1,19 @@
+{
+  "name": "Đặng Minh YYYYY",
+  "description": "Nhân viên Nghiên cứu phát triển - Kỹ sư (ID: 128)",
+  "email": "đặng.minh.yyyyy@example.com",
+  "phone": "0900000128",
+  "department": "Nghiên cứu phát triển",
+  "position": "Kỹ sư",
+  "upload_time": 1758477947.940991,
+  "file_path": "uploads/14631e29-0ee8-46b8-87cc-8699673d9b2f_person_128.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

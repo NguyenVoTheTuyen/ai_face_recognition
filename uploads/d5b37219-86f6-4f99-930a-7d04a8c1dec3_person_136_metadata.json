@@ -1,0 +1,19 @@
+{
+  "name": "Đào Minh GGGGGG",
+  "description": "Nhân viên Tài chính - Trưởng phòng (ID: 136)",
+  "email": "đào.minh.gggggg@example.com",
+  "phone": "0900000136",
+  "department": "Tài chính",
+  "position": "Trưởng phòng",
+  "upload_time": 1758477964.56244,
+  "file_path": "uploads/d5b37219-86f6-4f99-930a-7d04a8c1dec3_person_136.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Trần Văn B",
+      "confidence": 0.715486466884613
+    }
+  ]
+}

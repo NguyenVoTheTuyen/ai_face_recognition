@@ -1,0 +1,19 @@
+{
+  "name": "Ngô Văn PP",
+  "description": "Nhân viên Kinh doanh - Cố vấn (ID: 41)",
+  "email": "ngô.văn.pp@demo.com",
+  "phone": "0900000041",
+  "department": "Kinh doanh",
+  "position": "Cố vấn",
+  "upload_time": 1758477759.3023,
+  "file_path": "uploads/96d10fd8-5736-4951-a74e-0fead7b6b884_person_41.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Vũ Văn G",
+      "confidence": 0.7630651593208313
+    }
+  ]
+}

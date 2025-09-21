@@ -1,0 +1,19 @@
+{
+  "name": "Tôn Minh MMMMMM",
+  "description": "Nhân viên Công nghệ thông tin - Nhân viên (ID: 142)",
+  "email": "tôn.minh.mmmmmm@hotmail.com",
+  "phone": "0900000142",
+  "department": "Công nghệ thông tin",
+  "position": "Nhân viên",
+  "upload_time": 1758477979.0569742,
+  "file_path": "uploads/17497063-e8d7-4e53-9bdb-2c3c836ef926_person_142.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

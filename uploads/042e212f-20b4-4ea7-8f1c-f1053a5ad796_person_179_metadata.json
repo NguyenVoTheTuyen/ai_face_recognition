@@ -1,0 +1,19 @@
+{
+  "name": "Bạch Minh XXXXXXX",
+  "description": "Nhân viên Nhân sự - Trưởng nhóm (ID: 179)",
+  "email": "bạch.minh.xxxxxxx@company.com",
+  "phone": "0900000179",
+  "department": "Nhân sự",
+  "position": "Trưởng nhóm",
+  "upload_time": 1758478067.547402,
+  "file_path": "uploads/042e212f-20b4-4ea7-8f1c-f1053a5ad796_person_179.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

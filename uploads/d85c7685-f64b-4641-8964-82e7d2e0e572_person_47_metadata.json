@@ -1,0 +1,19 @@
+{
+  "name": "Trần Văn VV",
+  "description": "Nhân viên Vận hành - Tư vấn (ID: 47)",
+  "email": "trần.văn.vv@fake.com",
+  "phone": "0900000047",
+  "department": "Vận hành",
+  "position": "Tư vấn",
+  "upload_time": 1758477770.299066,
+  "file_path": "uploads/d85c7685-f64b-4641-8964-82e7d2e0e572_person_47.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

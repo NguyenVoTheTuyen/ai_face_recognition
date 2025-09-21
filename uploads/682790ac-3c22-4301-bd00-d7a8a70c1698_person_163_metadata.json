@@ -1,0 +1,19 @@
+{
+  "name": "Phan Minh HHHHHHH",
+  "description": "Nhân viên Tài chính - Giám đốc (ID: 163)",
+  "email": "phan.minh.hhhhhhh@test.com",
+  "phone": "0900000163",
+  "department": "Tài chính",
+  "position": "Giám đốc",
+  "upload_time": 1758478029.114532,
+  "file_path": "uploads/682790ac-3c22-4301-bd00-d7a8a70c1698_person_163.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Nguyễn Minh QQQQQ",
+  "description": "Nhân viên Pháp chế - Phân tích viên (ID: 120)",
+  "email": "nguyễn.minh.qqqqq@test.com",
+  "phone": "0900000120",
+  "department": "Pháp chế",
+  "position": "Phân tích viên",
+  "upload_time": 1758477930.957453,
+  "file_path": "uploads/c10d7632-00ef-4957-9403-956f4d899c6d_person_120.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

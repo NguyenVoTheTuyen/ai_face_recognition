@@ -1,0 +1,19 @@
+{
+  "name": "Thái Văn FFF",
+  "description": "Nhân viên Bảo trì - Cố vấn (ID: 57)",
+  "email": "thái.văn.fff@test.com",
+  "phone": "0900000057",
+  "department": "Bảo trì",
+  "position": "Cố vấn",
+  "upload_time": 1758477794.65947,
+  "file_path": "uploads/e9501390-c8ef-40e3-9de1-6059fe5124e4_person_57.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

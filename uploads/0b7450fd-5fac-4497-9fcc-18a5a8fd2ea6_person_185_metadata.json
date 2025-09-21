@@ -1,0 +1,19 @@
+{
+  "name": "Phan Hồng D",
+  "description": "Nhân viên Nghiên cứu phát triển - Phân tích viên (ID: 185)",
+  "email": "phan.hồng.d@hotmail.com",
+  "phone": "0900000185",
+  "department": "Nghiên cứu phát triển",
+  "position": "Phân tích viên",
+  "upload_time": 1758478081.14864,
+  "file_path": "uploads/0b7450fd-5fac-4497-9fcc-18a5a8fd2ea6_person_185.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Hà Thị SSSS",
+      "confidence": 0.709170326590538
+    }
+  ]
+}

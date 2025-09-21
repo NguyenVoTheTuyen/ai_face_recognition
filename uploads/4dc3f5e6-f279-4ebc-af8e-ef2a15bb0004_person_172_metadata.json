@@ -1,0 +1,19 @@
+{
+  "name": "Cao Minh QQQQQQQ",
+  "description": "Nhân viên Nghiên cứu phát triển - Tư vấn (ID: 172)",
+  "email": "cao.minh.qqqqqqq@hotmail.com",
+  "phone": "0900000172",
+  "department": "Nghiên cứu phát triển",
+  "position": "Tư vấn",
+  "upload_time": 1758478050.03364,
+  "file_path": "uploads/4dc3f5e6-f279-4ebc-af8e-ef2a15bb0004_person_172.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

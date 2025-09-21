@@ -1,0 +1,19 @@
+{
+  "name": "Đinh Thị XXX",
+  "description": "Nhân viên Marketing - Nhân viên (ID: 75)",
+  "email": "đinh.thị.xxx@test.com",
+  "phone": "0900000075",
+  "department": "Marketing",
+  "position": "Nhân viên",
+  "upload_time": 1758477831.8155031,
+  "file_path": "uploads/4076cc34-6fd5-4156-8b65-87102083be52_person_75.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

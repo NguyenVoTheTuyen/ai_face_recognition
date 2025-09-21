@@ -1,0 +1,19 @@
+{
+  "name": "Phạm Thị LLL",
+  "description": "Nhân viên Kế toán - Tư vấn (ID: 63)",
+  "email": "phạm.thị.lll@sample.com",
+  "phone": "0900000063",
+  "department": "Kế toán",
+  "position": "Tư vấn",
+  "upload_time": 1758477806.655849,
+  "file_path": "uploads/8d15cb56-4b93-4190-8197-65d4de7e488c_person_63.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}

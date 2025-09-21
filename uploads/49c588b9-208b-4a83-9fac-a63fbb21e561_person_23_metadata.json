@@ -1,0 +1,19 @@
+{
+  "name": "Thái Văn X",
+  "description": "Nhân viên Marketing - Tư vấn (ID: 23)",
+  "email": "thái.văn.x@company.com",
+  "phone": "0900000023",
+  "department": "Marketing",
+  "position": "Tư vấn",
+  "upload_time": 1758477720.9595678,
+  "file_path": "uploads/49c588b9-208b-4a83-9fac-a63fbb21e561_person_23.jpg",
+  "detection_file_path": null,
+  "face_count": 1,
+  "detected_faces": 1,
+  "recognized_faces": [
+    {
+      "name": "Unknown",
+      "confidence": 0.0
+    }
+  ]
+}
